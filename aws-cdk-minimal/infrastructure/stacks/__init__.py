@@ -1,0 +1,1 @@
+"""Concrete CDK stack definitions."""
